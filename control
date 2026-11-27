@@ -1,0 +1,8 @@
+Package: com.local.mcmodmenu
+Name: MCModMenu
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Hidden mod menu (autosprint, hitbox test tool) for Minecraft PE 1.1.5
+Maintainer: local
+Author: local
+Section: Tweaks
